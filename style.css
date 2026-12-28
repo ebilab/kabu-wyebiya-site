@@ -78,18 +78,6 @@ header {
   gap: 11px;
   margin-right: auto;
 }
-.brand b {
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  width: 45px;
-  height: 45px;
-  padding-bottom: 4px;
-  color: white;
-  background: var(--red);
-  font: 600 32px/1 var(--serif);
-  transform: rotate(-6deg);
-}
 nav,
 footer > div {
   gap: 2.4vw;
@@ -616,11 +604,6 @@ dd {
   .brand {
     font-size: 21px;
     gap: 6px;
-  }
-  .brand b {
-    width: 34px;
-    height: 34px;
-    font-size: 24px;
   }
   .menu {
     width: 24px;
