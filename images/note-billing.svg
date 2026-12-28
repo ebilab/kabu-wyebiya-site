@@ -22,8 +22,4 @@
     <g transform="translate(571 226)" color="#b33b27"><use href="#sheet"/><text x="126" y="58" font-size="31" fill="#b33b27">請求書</text></g>
   </g>
   <path d="M464 374h70m-23-23 23 23-23 23" stroke="#b33b27" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M794 462l61-24 61 24v47q0 48-61 78-61-30-61-78Z" fill="#27505a" stroke="#f8f1e6" stroke-width="7"/>
-  <path d="M837 502v-12a18 18 0 0 1 36 0v12" stroke="white" stroke-width="7" fill="none"/>
-  <rect x="826" y="500" width="58" height="43" rx="6" fill="white"/>
-  <path d="M855 516v12" stroke="#27505a" stroke-width="7" stroke-linecap="round"/>
 </svg>
