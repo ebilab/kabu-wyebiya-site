@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 632" width="1000" height="632" lang="ja">
+  <title>見積・請求管理システムの自社開発</title>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fbf6ec"/><stop offset="1" stop-color="#eee2cf"/></linearGradient>
+    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d7be98"/></pattern>
+    <g id="sheet">
+      <rect x="7" y="11" width="253" height="295" rx="10" fill="#6b4525" opacity=".12"/>
+      <rect width="253" height="295" rx="10" fill="white" stroke="#d7c9b5" stroke-width="2"/>
+      <path d="M30 92h104M30 112h71M30 185h193M30 218h193" stroke="#dedad4" stroke-width="7"/>
+      <path d="M30 149h193" stroke="currentColor" stroke-width="21"/>
+      <circle cx="199" cy="91" r="21" stroke="currentColor" fill="none" stroke-width="4"/>
+      <path d="M188 91l8 8 15-17" fill="none" stroke="currentColor" stroke-width="5"/>
+      <path d="M126 256h97" stroke="currentColor" stroke-width="9"/>
+    </g>
+  </defs>
+  <rect width="1000" height="632" fill="url(#paper)"/>
+  <path d="M0 200h135v432H0zM865 0h135v395H865z" fill="url(#dots)"/>
+  <g font-family="Yu Gothic, Hiragino Sans, Noto Sans CJK JP, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="500" y="101" font-size="50" letter-spacing="3" fill="#322a23">見積・請求管理システム</text>
+    <text x="500" y="162" font-size="33" letter-spacing="7" fill="#ab3624">自社開発</text>
+    <g transform="translate(176 226)" color="#27505a"><use href="#sheet"/><text x="126" y="58" font-size="31" fill="#27505a">見積書</text></g>
+    <g transform="translate(571 226)" color="#b33b27"><use href="#sheet"/><text x="126" y="58" font-size="31" fill="#b33b27">請求書</text></g>
+  </g>
+  <path d="M464 374h70m-23-23 23 23-23 23" stroke="#b33b27" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M794 462l61-24 61 24v47q0 48-61 78-61-30-61-78Z" fill="#27505a" stroke="#f8f1e6" stroke-width="7"/>
+  <path d="M837 502v-12a18 18 0 0 1 36 0v12" stroke="white" stroke-width="7" fill="none"/>
+  <rect x="826" y="500" width="58" height="43" rx="6" fill="white"/>
+  <path d="M855 516v12" stroke="#27505a" stroke-width="7" stroke-linecap="round"/>
+</svg>
