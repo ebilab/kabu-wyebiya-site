@@ -409,6 +409,15 @@ footer {
   padding: 60px 7%;
   font-size: 12px;
 }
+footer .brand {
+  align-items: baseline;
+  gap: 0.2em;
+  white-space: nowrap;
+}
+footer .brand span {
+  font: 600 0.64em/1 var(--serif);
+  letter-spacing: 0.03em;
+}
 footer p {
   margin: 35px 0;
 }
