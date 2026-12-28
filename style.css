@@ -417,7 +417,7 @@ footer p {
   grid-template-columns: 1fr 1fr;
   gap: 4%;
 }
-.intro > div {
+.intro > div:not(.lecture-frame) {
   padding: 6vw 0 6vw 16%;
   align-self: center;
 }
@@ -578,7 +578,7 @@ dd {
   .intro {
     gap: 5%;
   }
-  .intro > div {
+  .intro > div:not(.lecture-frame) {
     padding-left: 12%;
   }
   .grid {
@@ -682,7 +682,7 @@ dd {
   .split img {
     max-height: 340px;
   }
-  .intro > div {
+  .intro > div:not(.lecture-frame) {
     padding: 50px 6% 0;
   }
   .intro img {
@@ -730,5 +730,26 @@ dd {
   }
   * {
     transition: none !important;
+  }
+}
+
+/* Keep the speaker's face at the same focal point across image ratios. */
+.lecture-frame {
+  overflow: clip;
+  min-width: 0;
+}
+.lecture-frame img,
+.photo img[src="images/lecture-session.webp"] {
+  object-position: 36% 30%;
+  transform-origin: 36% 30%;
+  transform: scale(2);
+}
+.card:hover .photo img[src="images/lecture-session.webp"] {
+  transform: scale(2.08);
+}
+@media (min-width: 741px) {
+  .lecture-frame {
+    contain: size;
+    min-height: 400px;
   }
 }
