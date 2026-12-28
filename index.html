@@ -37,7 +37,7 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="canonical" href="https://wyebiya.ebilab.jp/" />
-    <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="style.css?v=notes1" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -210,6 +210,78 @@
           ></a>
         </div>
         <div class="grid">
+          <article class="practice-card" data-categories="Web制作 AI活用">
+            <div class="practice-card__image" role="img" aria-label="リニューアル後のwyEBIYAトップページ"
+              style="background-image: url(&quot;images/note-renewal.webp&quot;)"></div>
+            <div class="practice-card__body">
+              <time datetime="2026-12">2026年12月時点</time>
+              <ul class="practice-card__categories">
+                <li class="practice-card__chip practice-card__chip--brand">wyEBIYA</li>
+                <li class="practice-card__chip">Web制作</li>
+                <li class="practice-card__chip">AI活用</li>
+              </ul>
+              <h3 class="practice-card__title">Webサイトリニューアル</h3>
+              <p class="practice-card__summary">見学・研修・講演の違いがひと目で伝わるよう、ゑびやの現場写真と短い説明を組み合わせました。</p>
+              <button type="button" class="practice-card__more" data-modal-trigger aria-haspopup="dialog">詳しく見る</button>
+            </div>
+            <template class="practice-card__detail">
+              <ul class="practice-card__categories">
+                <li class="practice-card__chip practice-card__chip--brand">wyEBIYA</li>
+                <li class="practice-card__chip">Web制作</li>
+                <li class="practice-card__chip">AI活用</li>
+              </ul>
+              <h2 class="modal__title">Webサイトリニューアル</h2>
+              <dl class="modal__rows">
+                <div class="modal__row">
+                  <dt>見直したきっかけ</dt>
+                  <dd>初回の公開から半年。写真が表示されない箇所があり、どんな場所で何を学べるのか、文章だけでは想像しにくい状態でした。</dd>
+                </div>
+                <div class="modal__row">
+                  <dt>写真と見出しの選び方</dt>
+                  <dd>会社見学には厨房の様子、実践型研修にはボードゲームを囲む手元、講演にはマイクを持った講師の写真を選びました。「研修プログラム例」などの説明に添えた写真は、文章を読みやすくするために外しました。</dd>
+                </div>
+                <div class="modal__row">
+                  <dt>AIと人の役割</dt>
+                  <dd>AIで見出しの候補を出し、参加者が写った写真のぼかし加工にも活用しました。担当者が画面を見比べながら言葉や構図を選び、PCとスマートフォンでの見え方を確認して公開しました。</dd>
+                </div>
+              </dl>
+            </template>
+          </article>
+          <article class="practice-card" data-categories="Web制作">
+            <div class="practice-card__image" role="img" aria-label="初回公開時のwyEBIYAトップページ"
+              style="background-image: url(&quot;images/note-launch.webp&quot;)"></div>
+            <div class="practice-card__body">
+              <time datetime="2026-06">2026年6月時点</time>
+              <ul class="practice-card__categories">
+                <li class="practice-card__chip practice-card__chip--brand">wyEBIYA</li>
+                <li class="practice-card__chip">Web制作</li>
+              </ul>
+              <h3 class="practice-card__title">Webサイト構築</h3>
+              <p class="practice-card__summary">講演・研修・現場見学の情報をまとめ、目的に合うプログラムを探して相談できるwyEBIYAのサイトを公開しました。</p>
+              <button type="button" class="practice-card__more" data-modal-trigger aria-haspopup="dialog">詳しく見る</button>
+            </div>
+            <template class="practice-card__detail">
+              <ul class="practice-card__categories">
+                <li class="practice-card__chip practice-card__chip--brand">wyEBIYA</li>
+                <li class="practice-card__chip">Web制作</li>
+              </ul>
+              <h2 class="modal__title">Webサイト構築</h2>
+              <dl class="modal__rows">
+                <div class="modal__row">
+                  <dt>サイトの目的</dt>
+                  <dd>講演会や社員研修、視察を企画する方が、ゑびやで何を学べるかを事前に把握できるようにしました。</dd>
+                </div>
+                <div class="modal__row">
+                  <dt>ページ構成の工夫</dt>
+                  <dd>トップページで3つのプログラムを比較できるようにし、詳細ページには講演のテーマ、研修の内容、見学の流れをそれぞれ掲載しました。実際の仕事でのAIやデータの使い方を紹介する「実践メモ」も設けました。</dd>
+                </div>
+                <div class="modal__row">
+                  <dt>公開方法</dt>
+                  <dd>HTML、CSS、JavaScriptで5ページを作り、GitHub Pagesで独自ドメインを設定して公開しました。各ページからEBILABのお問い合わせフォームに進めるようにしました。</dd>
+                </div>
+              </dl>
+            </template>
+          </article>
           <article class="practice-card" data-categories="AI活用 販促・デザイン 店舗施策">
             <div
               class="practice-card__image"
@@ -220,6 +292,7 @@
               style="background-image: url(&quot;images/note-gelato.webp&quot;)"
             ></div>
             <div class="practice-card__body">
+              <time datetime="2026-06">2026年6月時点</time>
               <ul class="practice-card__categories">
                 <li class="practice-card__chip practice-card__chip--brand">ゑびや</li>
                 <li class="practice-card__chip">AI活用</li>
@@ -261,110 +334,6 @@
                   <dt>よかった点</dt>
                   <dd>
                     初期案づくりにかかる時間を抑えながら、商品の見せ方やデザインの方向性をスピーディーに整理できた
-                  </dd>
-                </div>
-              </dl>
-            </template>
-          </article>
-          <article class="practice-card" data-categories="AI活用 資料作成 講演・研修準備">
-            <div
-              class="practice-card__image"
-              role="img"
-              aria-label="講演・研修資料の構成づくり"
-              data-placeholder="表紙サンプル・構成メモ・スライド一部"
-              data-has-image="true"
-              style="background-image: url(&quot;images/note-slides.webp&quot;)"
-            ></div>
-            <div class="practice-card__body">
-              <ul class="practice-card__categories">
-                <li class="practice-card__chip practice-card__chip--brand">wyEBIYA</li>
-                <li class="practice-card__chip">AI活用</li>
-                <li class="practice-card__chip">資料作成</li>
-                <li class="practice-card__chip">講演・研修準備</li>
-              </ul>
-              <h3 class="practice-card__title">講演・研修資料の構成づくり</h3>
-              <p class="practice-card__summary">
-                講演や研修の企画段階でAIを活用し、構成案や説明文のたたき台を作成しています。
-              </p>
-              <button type="button" class="practice-card__more" data-modal-trigger aria-haspopup="dialog">
-                詳しく見る
-              </button>
-            </div>
-
-            <template class="practice-card__detail">
-              <ul class="practice-card__categories">
-                <li class="practice-card__chip practice-card__chip--brand">wyEBIYA</li>
-                <li class="practice-card__chip">AI活用</li>
-                <li class="practice-card__chip">資料作成</li>
-                <li class="practice-card__chip">講演・研修準備</li>
-              </ul>
-              <h2 class="modal__title">講演・研修資料の構成づくり</h2>
-              <dl class="modal__rows">
-                <div class="modal__row">
-                  <dt>実施内容</dt>
-                  <dd>講演や研修の企画段階で、構成案や説明文のたたき台を作成</dd>
-                </div>
-                <div class="modal__row">
-                  <dt>活用ポイント</dt>
-                  <dd>AIを使って伝えたい内容を整理し、対象者に合わせた流れを検討</dd>
-                </div>
-                <div class="modal__row">
-                  <dt>よかった点</dt>
-                  <dd>資料作成前の整理や方向性の確認がしやすくなった</dd>
-                </div>
-              </dl>
-            </template>
-          </article>
-          <article class="practice-card" data-categories="AI活用 データ活用 業務改善">
-            <div
-              class="practice-card__image"
-              role="img"
-              aria-label="日々のデータ分析結果のSlack共有"
-              data-placeholder="Slack投稿イメージ・データ分析結果・共有画面"
-              data-has-image="true"
-              style="background-image: url(&quot;images/note-slack.webp&quot;)"
-            ></div>
-            <div class="practice-card__body">
-              <ul class="practice-card__categories">
-                <li class="practice-card__chip practice-card__chip--brand">ゑびや / EBILAB</li>
-                <li class="practice-card__chip">AI活用</li>
-                <li class="practice-card__chip">データ活用</li>
-                <li class="practice-card__chip">業務改善</li>
-              </ul>
-              <h3 class="practice-card__title">日々のデータ分析結果のSlack共有</h3>
-              <p class="practice-card__summary">
-                日々の売上や来客などのデータ分析結果をAIで整理し、Slackに投稿することで、店舗や社内で状況を確認しやすくしています。
-              </p>
-              <button type="button" class="practice-card__more" data-modal-trigger aria-haspopup="dialog">
-                詳しく見る
-              </button>
-            </div>
-
-            <template class="practice-card__detail">
-              <ul class="practice-card__categories">
-                <li class="practice-card__chip practice-card__chip--brand">ゑびや / EBILAB</li>
-                <li class="practice-card__chip">AI活用</li>
-                <li class="practice-card__chip">データ活用</li>
-                <li class="practice-card__chip">業務改善</li>
-              </ul>
-              <h2 class="modal__title">日々のデータ分析結果のSlack共有</h2>
-              <dl class="modal__rows">
-                <div class="modal__row">
-                  <dt>実施内容</dt>
-                  <dd>
-                    日々の売上・来客・商品動向などのデータ分析結果をAIで整理し、Slack上に投稿しています。
-                  </dd>
-                </div>
-                <div class="modal__row">
-                  <dt>活用ポイント</dt>
-                  <dd>
-                    AIを使ってデータの傾向や注目ポイントを整理し、関係者が日々の状況を把握しやすい形で共有しています。
-                  </dd>
-                </div>
-                <div class="modal__row">
-                  <dt>よかった点</dt>
-                  <dd>
-                    データを確認する習慣づくりにつながり、店舗や社内で状況を共有しやすくなりました。日々の判断や改善のきっかけとして活用しやすくなっています。
                   </dd>
                 </div>
               </dl>
@@ -440,6 +409,6 @@
       </p>
       © wyEBIYA, Inc.
     </footer>
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=notes1"></script>
   </body>
 </html>

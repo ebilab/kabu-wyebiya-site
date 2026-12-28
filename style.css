@@ -753,3 +753,37 @@ dd {
     min-height: 400px;
   }
 }
+
+.practice-card time, dialog time {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 13px;
+  color: #635d54;
+}
+time + .practice-card__categories { margin-top: 0; }
+.note-period {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+.note-period select {
+  border: 1px solid var(--line);
+  padding: 9px 12px;
+  font: inherit;
+  color: inherit;
+  background-color: white;
+  border-radius: 5px;
+  margin-left: 6px;
+}
+#no-notes button { color: var(--red); text-decoration: underline; }
+.practice-card:not([hidden]), .practice-card__body {
+  display: flex;
+  flex-direction: column;
+}
+.practice-card__body { flex: 1; }
+.practice-card__summary { margin-bottom: 24px; }
+.practice-card__more { margin-top: auto; }

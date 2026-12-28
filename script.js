@@ -46,7 +46,7 @@ if (dialog) {
       image.alt = card.querySelector("h3").textContent;
       dialog
         .querySelector("div")
-        .replaceChildren(image, card.querySelector("template").content.cloneNode(true));
+        .replaceChildren(image, card.querySelector("time").cloneNode(true), card.querySelector("template").content.cloneNode(true));
       dialog.querySelector("h2").id = "note-title";
       dialog.setAttribute("aria-labelledby", "note-title");
       dialog.showModal();
@@ -54,17 +54,41 @@ if (dialog) {
     };
   });
 }
-const filters = document.querySelectorAll("[data-filter]");
-filters.forEach(
-  (button) =>
-    (button.onclick = () => {
-      filters.forEach((b) => {
-        b.setAttribute("aria-pressed", b === button);
-        b.classList.toggle("is-active", b === button);
-      });
-      const tag = button.dataset.filter;
-      articles.forEach(
-        (card) => (card.hidden = tag !== "all" && !card.dataset.categories.split(" ").includes(tag)),
-      );
-    }),
-);
+const period = document.querySelector("#period");
+if (period) {
+  const filters = document.querySelectorAll("[data-filter]");
+  const empty = document.querySelector("#no-notes");
+  const dates = new Set(Array.from(articles, card => card.querySelector("time").dateTime));
+  for (const date of [...dates].sort().reverse()) {
+    const [year, month] = date.split("-");
+    period.add(new Option(year + "年" + Number(month) + "月", date));
+  }
+  function filterNotes() {
+    const tag = document.querySelector("[data-filter].is-active").dataset.filter;
+    let count = 0;
+    for (const card of articles) {
+      const matchesMonth = !period.value || card.querySelector("time").dateTime === period.value;
+      const matchesTag = tag === "all" || card.dataset.categories.split(" ").includes(tag);
+      card.hidden = !(matchesMonth && matchesTag);
+      if (!card.hidden) count++;
+    }
+    document.querySelector("#note-count").textContent = count + "件 / 全" + articles.length + "件";
+    empty.hidden = count !== 0;
+  }
+  for (const button of filters) {
+    button.onclick = () => {
+      for (const other of filters) {
+        other.setAttribute("aria-pressed", other === button);
+        other.classList.toggle("is-active", other === button);
+      }
+      filterNotes();
+    };
+  }
+  period.onchange = filterNotes;
+  empty.querySelector("button").onclick = () => {
+    period.value = "";
+    filters[0].click();
+    period.focus();
+  };
+  filterNotes();
+}
