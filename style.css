@@ -738,12 +738,13 @@ dd {
   overflow: clip;
   min-width: 0;
 }
+.lecture-frame img,
 .photo img[src="images/lecture-session.webp"] {
   object-position: 36% 30%;
   transform-origin: 36% 30%;
 }
 .lecture-frame img {
-  object-position: 39% 32%;
+  transform: scale(2.5);
 }
 .photo img[src="images/lecture-session.webp"] {
   transform: scale(2);
